@@ -1,7 +1,7 @@
 
 <h1 align="center">Hi 👋, I'm Hemanshi Kareliya</h1>
 
-<h3 align="center">Python Developer | BSc IT Student</h3>
+<h3 align="center">Python Developer | MSc IT Student</h3>
 
 <p align="center">
   🚀 Learning, Building & Growing Every Day
